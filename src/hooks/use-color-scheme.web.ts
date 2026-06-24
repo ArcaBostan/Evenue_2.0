@@ -8,6 +8,7 @@ export function useColorScheme() {
   const [hasHydrated, setHasHydrated] = useState(false);
 
   useEffect(() => {
+    // Web starts with a stable light theme, then switches after hydration.
     setHasHydrated(true);
   }, []);
 
